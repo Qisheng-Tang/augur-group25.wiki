@@ -162,9 +162,10 @@ Commits per week reflects the popularity of the open source project. It means th
 
 ### Choosing Facade
 
-We choose Facade as our decision. That is because repositories based on Facade have finished backend. So we only need to focuse on frontend design. 
+ We choose Facade as our decision. That is because repositories based on Facade have finished backend. So we only need to focuse on frontend design. 
+ 
 ----------
-### Mock up Visual Design
+## Mock up Visual Design
 
 Currently, We have linked the website to EC2 server
 
