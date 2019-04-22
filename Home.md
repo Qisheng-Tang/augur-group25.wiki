@@ -163,8 +163,22 @@ Commits per week reflects the popularity of the open source project. It means th
 ### Choosing Facade
 
 We choose Facade as our decision. That is because repositories based on Facade have finished backend. So we only need to focuse on frontend design. 
+----------
+### Mock up Visual Design
+
+Currently, We have linked the website to EC2 server
+
+Below is the screenshot for the website
+
+We need modify some problem such as the graph shows the date ended at 1969.
+
+![Visual Deisgn 1](https://raw.githubusercontent.com/Qisheng-Tang/augur-group25/master/Visual%20Design.png)
+
+![Visual Design 2](https://raw.githubusercontent.com/Qisheng-Tang/augur-group25/master/Visual%20Design%202.png)
+
 
 ----------
+
 ## Unit Tests:
 
 * Unit tests for the following use cases: lines changed by week, lines changed by month, and commits by week. These are the unit tests for all three use cases that are implemented in test_facade.py
@@ -200,4 +214,3 @@ Who is Doing What:
         Ryan Stephens: defined languages and skill gaps for project.  Will work on Python stubs and connecting them to HTML.
 
         Qisheng Tang: created the functional requirements document and assisted in defining languages and skill gaps for the project.
-
